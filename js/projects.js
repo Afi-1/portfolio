@@ -18,8 +18,8 @@ window.SITE = {
   location: "Accra, Ghana",
   github: "Afi-1",
   // Leave email or linkedin as "" to hide that contact button.
-  email: "",
-  linkedin: "",
+  email: "adetiwendy07@gmail.com",
+  linkedin: "https://www.linkedin.com/in/wendy-adeti-bab1b235b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
 };
 
 window.PROJECTS = [
@@ -40,7 +40,7 @@ window.PROJECTS = [
     category: "frontend",
     tags: ["React", "CI/CD", "GitHub Actions", "Team project"],
     repo: "",
-    live: "",
+    live: "https://wfwma-frontend.onrender.com/",
     featured: true,
     note: "Client project · private repo",
   },
