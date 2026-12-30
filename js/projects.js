@@ -62,7 +62,7 @@ window.PROJECTS = [
     category: "frontend",
     tags: ["React", "React Router", "Vite", "JavaScript"],
     repo: "https://github.com/Afi-1/shuffle-app-js",
-    live: "",
+    live: "https://shuffle-app-js-production.up.railway.app/",
   },
   {
     title: "Motivational Website",
