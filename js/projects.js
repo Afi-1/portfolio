@@ -30,7 +30,7 @@ window.PROJECTS = [
     category: "fullstack",
     tags: ["React 19", "TypeScript", "Tailwind CSS", "TanStack Query", "FastAPI", "SQLAlchemy", "PostgreSQL", "Docker", "JWT", "PWA"],
     repo: "https://github.com/Afi-1/Health-hub-base",
-    live: "",
+    live: "https://health-hub-base.vercel.app/",
     featured: true,
   },
   {
